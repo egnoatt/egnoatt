@@ -4,20 +4,19 @@
 
 **Lavoro all'intersezione tra progetti complessi, engineering, governance e strumenti digitali concreti.**
 
-Accanto alla mia esperienza nel project management e nella governance, costruisco sistemi semplici e utilizzabili che aiutano a trasformare valutazioni, dati e giudizio esperto in priorità più chiare e decisioni migliori.
+Accanto alla mia esperienza nella governance dei progetti e nell'ingegneria, sviluppo strumenti digitali e prototipi per organizzare le informazioni, chiarire i requisiti e supportare le decisioni. Definisco obiettivi, requisiti e criteri di accettazione; strumenti e agenti AI mi affiancano nell'analisi, nell'implementazione e nelle verifiche. Valuto i risultati e decido come procedere.
 
-Questo repository rappresenta il lato tecnico/builder di quel lavoro: applicazioni web, workflow dati, analisi assistita da AI, strumenti di supporto decisionale e visualizzazione.
+GitHub presenta una selezione del mio lavoro tecnico, dai dimostratori alle applicazioni web pubblicate.
 
 ---
 
 ## Cosa Costruisco
 
-- Strumenti per maturità organizzativa delle PMI e supporto ai consulenti
-- Workflow di decision support assistiti da AI
-- Sistemi orientati alla governance per evidenze, tracciabilità ed esecuzione controllata
-- Dashboard, report e utility riutilizzabili per dati
-- Strumenti di visualizzazione per analisi tecniche e operative
-- Esperimenti tecnici creativi con codice, AI e workflow musicali
+- Strumenti per organizzare le informazioni e supportare le decisioni, anche per professionisti e PMI
+- Flussi dati, dashboard e report
+- Applicazioni web e visualizzazione tecnica
+- Prototipi e flussi di lavoro assistiti dall'AI, con attenzione alle evidenze e alla tracciabilità
+- Esperimenti tecnici creativi, anche in ambito musicale
 
 ---
 
@@ -25,19 +24,17 @@ Questo repository rappresenta il lato tecnico/builder di quel lavoro: applicazio
 
 ### [gnoatto.pro](https://gnoatto.pro)
 
-Sito personale e spazio di scrittura sui temi di esecuzione strutturata, maturità delle PMI, strumenti digitali e AI pratica.
+Portfolio professionale con casi di ingegneria e governance dei progetti, applicazioni digitali, dimostratori e ricerca indipendente in corso.
 
 ### [solid-overlay-viewer](https://github.com/egnoatt/solid-overlay-viewer)
 
-Dimostratore open-source React/Three.js per sovrapporre mesh sintetiche e point cloud sintetiche in un viewer 3D client-side.
+Dimostratore open-source React/Three.js per sovrapporre mesh e nuvole di punti sintetiche in un visualizzatore 3D client-side. Solo dati sintetici; non validato per uso industriale o metrologico.
 
 ### [Sabina_site](https://github.com/egnoatt/Sabina_site)
 
 Implementazione pubblica di un sito realizzato con Next.js, TypeScript, Tailwind CSS, metadati SEO, miglioramenti di accessibilità e deploy su Vercel.
 
-Altri lavori comprendono repository privati dedicati a framework di governance, esecuzione strutturata, sperimentazione AI e ricerca di prodotto. Restano privati mentre sono in sviluppo attivo.
-
-Altri repository pubblici potranno essere aggiunti qui quando saranno pronti per essere condivisi in modo pulito.
+Qui condivido soltanto materiali pronti per la divulgazione pubblica. I progetti hanno livelli di maturità diversi; un dimostratore non prova l'adozione operativa.
 
 ---
 
@@ -60,7 +57,7 @@ Altri repository pubblici potranno essere aggiunti qui quando saranno pronti per
 
 ---
 
-## Tech Stack
+## Tecnologie utilizzate nei progetti selezionati
 
 **Frontend:** Next.js, React, TypeScript, Tailwind CSS  
 **Backend e dati:** Supabase, PostgreSQL, Python  
