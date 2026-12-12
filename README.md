@@ -4,20 +4,19 @@
 
 **I work at the intersection of complex projects, engineering, governance, and practical digital tools.**
 
-Alongside my project and governance experience, I build small, usable systems that help turn assessments, data, and expert judgment into clearer priorities and better decisions.
+Alongside my work in project governance and engineering, I develop practical digital tools and prototypes to organize information, clarify requirements, and support decisions. I define goals, requirements and acceptance criteria; AI tools and agents assist with analysis, implementation and verification. I review the results and decide how to proceed.
 
-This repository is the technical/builder side of that work: web apps, data workflows, AI-assisted analysis, decision-support tools, and visualization.
+GitHub presents selected technical work, ranging from demonstrators to deployed web applications.
 
 ---
 
 ## What I Build
 
-- SME maturity and advisor-support tools
-- AI-assisted decision-support workflows
-- Governance-aware systems for evidence, traceability, and controlled execution
-- Dashboards, reports, and reusable data utilities
-- Visualization tools for technical and operational analysis
-- Creative technical experiments with code, AI, and music workflows
+- Tools for organizing information and supporting decisions, including tools for professionals and SMEs
+- Data workflows, dashboards and reports
+- Web applications and technical visualization
+- AI-assisted prototypes and workflows with attention to evidence and traceability
+- Creative technical experiments, including music workflows
 
 ---
 
@@ -25,19 +24,17 @@ This repository is the technical/builder side of that work: web apps, data workf
 
 ### [gnoatto.pro](https://gnoatto.pro)
 
-Personal website and writing space for my work around structured execution, SME maturity, digital tools, and practical AI.
+Professional portfolio with engineering and project-governance case studies, digital applications, demonstrators and ongoing independent research.
 
 ### [solid-overlay-viewer](https://github.com/egnoatt/solid-overlay-viewer)
 
-Open-source React/Three.js demonstrator for overlaying synthetic mesh and point-cloud data in a client-side 3D viewer.
+Open-source React/Three.js demonstrator for overlaying synthetic mesh and point-cloud data in a client-side 3D viewer. Synthetic data only; not validated for industrial or metrology use.
 
 ### [Sabina_site](https://github.com/egnoatt/Sabina_site)
 
 Public website implementation built with Next.js, TypeScript, Tailwind CSS, SEO metadata, accessibility improvements, and Vercel deployment.
 
-Other work includes private repositories for governance frameworks, structured execution, AI experimentation, and product research. They remain private while under active development.
-
-Additional public repositories may be added here when they are ready to be shared cleanly.
+Only public-ready artifacts are shared here. Projects are at different stages of maturity; demonstrators are not evidence of operational adoption.
 
 ---
 
@@ -60,7 +57,7 @@ Additional public repositories may be added here when they are ready to be share
 
 ---
 
-## Tech Stack
+## Technologies used in selected projects
 
 **Frontend:** Next.js, React, TypeScript, Tailwind CSS  
 **Backend & Data:** Supabase, PostgreSQL, Python  
