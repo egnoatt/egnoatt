@@ -2,21 +2,25 @@
 
 🇮🇹 Italian version: [README.it.md](./README.it.md)
 
-**I work at the intersection of complex projects, engineering, governance, and practical digital tools.**
+**I’m a mechanical engineer working across industrial programs, product development and R&D planning.**
 
-Alongside my work in project governance and engineering, I develop practical digital tools and prototypes to organize information, clarify requirements, and support decisions. I define goals, requirements and acceptance criteria; AI tools and agents assist with analysis, implementation and verification. I review the results and decide how to proceed.
+## Try two small examples
 
-GitHub presents selected technical work, ranging from demonstrators to deployed web applications.
+I start with a decision someone has to make. I define what the tool must show, ask AI agents to help implement and test it, and check where the result stops being useful.
 
----
+Download either HTML file and open it in a browser. Both work offline in English and Italian with invented data.
 
-## What I Build
+### [Can production and a project share the same team?](./examples/capacity.html)
 
-- Tools for organizing information and supporting decisions, including tools for professionals and SMEs
-- Data workflows, dashboards and reports
-- Web applications and technical visualization
-- AI-assisted prototypes and workflows with attention to evidence and traceability
-- Creative technical experiments, including music workflows
+A team has 40 hours available, all booked for production. A project needs another eight. Change production to 32 hours. The numbers now fit, but someone still needs to check skills and shifts with the team lead.
+
+### [Do two reports describe the same event?](./examples/evidence.html)
+
+One report says 18 minutes of downtime, the other 23. Make the numbers match, then change the second measure to repair time. The tool keeps the durations separate. [Read the reasoning and the correction example in Italian](https://www.gnoatto.pro/projects/evidence-under-disagreement).
+
+### [From meeting notes to the next conversation](https://www.gnoatto.pro/commercialisti)
+
+In the Italian Officina Delta simulation, follow a professional’s notes through to the next meeting. Look for the difference between a suggested question and a decision already made. The professional reviews the draft.
 
 ---
 
