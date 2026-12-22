@@ -28,7 +28,13 @@ Portfolio professionale con casi di ingegneria e governance dei progetti, applic
 
 ### [solid-overlay-viewer](https://github.com/egnoatt/solid-overlay-viewer)
 
-Dimostratore open-source React/Three.js per sovrapporre mesh e nuvole di punti sintetiche in un visualizzatore 3D client-side. Solo dati sintetici; non validato per uso industriale o metrologico.
+Prima di accettare un risultato, mi chiedo quale verifica potrebbe farmi cambiare idea.
+
+Il visualizzatore open source usa React e Three.js per sovrapporre due elementi sintetici, una mesh 3D e una nuvola di punti. A occhio possono apparire allineate. Come si può verificare l’accuratezza dell’allineamento?
+
+Per valutare un futuro metodo di allineamento, il piano di prova propone di confrontare lo spostamento e la rotazione stimati con quelli usati per generare i dati. La sola sovrapposizione visiva non dimostra l’accuratezza delle misure su un oggetto reale. Il dimostratore non è validato per uso industriale o metrologico.
+
+[Accuracy experiments](https://github.com/egnoatt/solid-overlay-viewer/blob/main/ACCURACY_EXPERIMENTS.md)
 
 ### [Sabina_site](https://github.com/egnoatt/Sabina_site)
 
