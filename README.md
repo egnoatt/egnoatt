@@ -28,7 +28,13 @@ Professional portfolio with engineering and project-governance case studies, dig
 
 ### [solid-overlay-viewer](https://github.com/egnoatt/solid-overlay-viewer)
 
-Open-source React/Three.js demonstrator for overlaying synthetic mesh and point-cloud data in a client-side 3D viewer. Synthetic data only; not validated for industrial or metrology use.
+Before I accept a result, I ask what evidence would change my mind.
+
+This open-source viewer uses React and Three.js to overlay a synthetic 3D mesh and a synthetic point cloud. They may look aligned. How could we check the accuracy of that alignment?
+
+To evaluate a future alignment method, the test plan proposes comparing its estimated translation and rotation with those used to generate the data. The visual overlay alone cannot establish measurement accuracy on a real object. The demo has not been validated for industrial or metrology use.
+
+[Accuracy experiments](https://github.com/egnoatt/solid-overlay-viewer/blob/main/ACCURACY_EXPERIMENTS.md)
 
 ### [Sabina_site](https://github.com/egnoatt/Sabina_site)
 
