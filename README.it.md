@@ -2,21 +2,25 @@
 
 🇬🇧 English version: [README.md](./README.md)
 
-**Lavoro all'intersezione tra progetti complessi, engineering, governance e strumenti digitali concreti.**
+**Sono un ingegnere meccanico. Lavoro su programmi industriali, sviluppo prodotto e pianificazione delle risorse R&D.**
 
-Accanto alla mia esperienza nella governance dei progetti e nell'ingegneria, sviluppo strumenti digitali e prototipi per organizzare le informazioni, chiarire i requisiti e supportare le decisioni. Definisco obiettivi, requisiti e criteri di accettazione; strumenti e agenti AI mi affiancano nell'analisi, nell'implementazione e nelle verifiche. Valuto i risultati e decido come procedere.
+## Due esempi da provare
 
-GitHub presenta una selezione del mio lavoro tecnico, dai dimostratori alle applicazioni web pubblicate.
+Parto da una decisione che qualcuno deve prendere. Definisco cosa deve mostrare lo strumento, coinvolgo gli agenti AI nello sviluppo e nelle prove e controllo quando il risultato smette di essere utile.
 
----
+Scarica il file HTML che ti interessa e aprilo nel browser. Entrambi funzionano offline in italiano e inglese con dati inventati.
 
-## Cosa Costruisco
+### [Produzione e progetto possono contare sulle stesse persone?](./examples/capacity.html)
 
-- Strumenti per organizzare le informazioni e supportare le decisioni, anche per professionisti e PMI
-- Flussi dati, dashboard e report
-- Applicazioni web e visualizzazione tecnica
-- Prototipi e flussi di lavoro assistiti dall'AI, con attenzione alle evidenze e alla tracciabilità
-- Esperimenti tecnici creativi, anche in ambito musicale
+Un reparto ha 40 ore disponibili, tutte impegnate in produzione. Un progetto ne chiede altre otto. Riduci a 32 le ore di produzione. Ora i conti tornano, ma restano da verificare turni e competenze con il responsabile.
+
+### [Due rapporti descrivono lo stesso evento?](./examples/evidence.html)
+
+Un rapporto indica 18 minuti di fermo, l’altro 23. Porta entrambi a 18 e imposta il secondo sul tempo di intervento. Lo strumento tiene separate le due durate. [Leggi il ragionamento e il caso della correzione](https://www.gnoatto.pro/projects/evidence-under-disagreement).
+
+### [Dalle note alla riunione successiva](https://www.gnoatto.pro/commercialisti)
+
+Nel caso simulato di Officina Delta, segui il percorso dalle note del professionista al prossimo incontro. Osserva la differenza tra una domanda suggerita e una decisione già presa. Il professionista verifica la bozza.
 
 ---
 
