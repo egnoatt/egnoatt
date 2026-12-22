@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Enrico Gnoatto · capacity</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#f2f5f4;color:#142e38;font:17px/1.5 system-ui,sans-serif}main{max-width:820px;margin:auto;padding:5vw 20px}header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #adc5bf;padding-bottom:18px}small,b{font-size:13px;font-weight:650;letter-spacing:.055em;text-transform:uppercase}h1{font:normal clamp(32px,5vw,47px)/1.07 Georgia;max-width:680px}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px}label,article{display:block;background:white;padding:19px;border-radius:12px}input,select,button{font:inherit;color:inherit;background:white;border:1px solid #7d9996;padding:8px;border-radius:7px;max-width:100%}input{width:100%;margin-top:8px;font-size:24px}button{cursor:pointer}article{margin:18px 0;background:#153642;color:white}output{display:block;font-size:1.55em}p{max-width:65ch}footer{margin-top:32px;font-size:14px;color:#425d62}a{color:inherit}meter{width:100%;height:22px}</style><main><header><small>Enrico Gnoatto · 01 / 02</small><button type="button" id="lang">Italiano</button></header>
+<h1><span data-locale="en">Can the team take on both requests?</span><span data-locale="it" hidden>Il reparto può coprire entrambe le richieste?</span></h1><p><span data-locale="en">One team, one week. All requests draw on the same pool of hours. Change the values to see when a discussion is needed.</span><span data-locale="it" hidden>Un reparto, una settimana. Le richieste impegnano le stesse persone. Cambia le ore per vedere quando serve un confronto.</span></p>
+<form><section><label><span data-locale="en">Team hours</span><span data-locale="it" hidden>Ore disponibili</span><input type="number" min="0" max="80" step="1" id="available" required value="40"></label><label><span data-locale="en">Production hours</span><span data-locale="it" hidden>Ore di produzione</span><input type="number" min="0" max="80" step="1" id="booked" required value="40"></label><label><span data-locale="en">Project hours</span><span data-locale="it" hidden>Ore di progetto</span><input type="number" min="0" max="80" step="1" id="request" required value="8"></label></section><article aria-live="polite"><output id="result"></output><div id="action"></div></article>
+<button type="reset">Reset</button></form>
+<p><span data-locale="en">Try 32 production hours. A zero balance does not check skills, shifts or authorization.</span><span data-locale="it" hidden>Prova con 32 ore di produzione. Il saldo zero lascia da verificare competenze, turni e autorizzazioni.</span></p><footer><span data-locale="en">Synthetic data · Local simulation · No data sent or saved</span><span data-locale="it" hidden>Dati inventati · Simulazione locale · Nessun dato inviato o salvato</span></footer></main>
+<script>
+const el = id => document.getElementById(id);
+let it = false;
+function update() {
+  const form = document.querySelector("form");
+  if (!form.checkValidity()) {
+    el("result").textContent = it ? "Controlla i valori inseriti" : "Check the input values";
+    el("action").textContent = it ? "Usa numeri interi tra 0 e 80." : "Use whole numbers from 0 to 80.";
+    return;
+  }
+  const hours = id => Number(el(id).value);
+  const balance = hours("available") - hours("booked") - hours("request");
+  el("result").textContent = Math.abs(balance) + (balance < 0 ? (it ? " ore mancanti" : " h short") : (it ? " ore residue" : " h remaining"));
+  el("action").textContent = balance < 0
+    ? (it ? "Discuti il fabbisogno con il responsabile di funzione. Nessuna assegnazione automatica." : "Discuss the request with the function lead. No automatic allocation.")
+    : (it ? "Le ore bastano sulla carta. Verifica la fattibilità con il responsabile." : "The hours fit on paper. Check feasibility with the function lead.");
+}
+el("lang").onclick = () => {
+  it = !it;
+  document.documentElement.lang = it ? "it" : "en";
+  el("lang").textContent = it ? "English" : "Italiano";
+  for (const e of document.querySelectorAll("[lang] span[data-locale]")) e.hidden = e.dataset.locale !== document.documentElement.lang;
+  update();
+};
+document.querySelector("form").oninput = update;
+document.querySelector("form").onreset = () => setTimeout(update,0);
+update();
+</script></html>
